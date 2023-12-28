@@ -11,3 +11,5 @@ go get "go.opentelemetry.io/otel" \
 ```
 
 Since we're instrumenting the `gorilla/mux` package, we'll need to install the instrumentation library `go.opentelemetry.io/contrib/instrumentation/github.com/gorilla/mux/otelmux`
+
+## What is OpenTelemetry Propagator
