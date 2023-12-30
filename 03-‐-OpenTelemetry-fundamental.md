@@ -8,7 +8,7 @@
 5. OTLP
 6. OpenTelemetry Jaeger
 
-#### 1. OpenTelemetry API
+## 1. OpenTelemetry API
 
 **OpenTelemetry API** is a programming interface that you can use to instrument code to collect telemetry data such as traces, metrics, and logs.
 
